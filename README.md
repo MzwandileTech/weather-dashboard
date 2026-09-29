@@ -1,31 +1,23 @@
-# Weather Dashboard
+# Isimo Sezulu
 
-This project is a fully responsive, visually appealing mock-up of a weather dashboard application, built using **React** and styled with **Tailwind CSS**. It leverages client-side mock data and geolocation features to simulate a real-world weather app experience, without requiring an external weather API.
+Isimo Sezulu is a responsive weather intelligence application built with React and Tailwind CSS. It combines live Open-Meteo forecasts, global location search, automatic browser geolocation, and activity insights derived from current and hourly weather data.
 
 ## Features
 
-- **Real-Time Data Simulation**: Displays current weather details and a 7-day temperature forecast using randomly generated mock data.
-- **Fully Responsive Design**: Optimized for seamless viewing on mobile, tablet, and desktop devices.
-- **Location Management**:
-  - **Random Data Refresh**: The **Data** button cycles through random South African cities and updates the UI and map location.
-  - **Search Functionality**: Simulates searching for specific South African cities (e.g., Durban, Pretoria) and updates the display.
-  - **Geolocation**: The **My Location** button uses the browser's Geolocation API to fetch your coordinates and updates the map accordingly.
-- **Interactive Map**: Integrates **Leaflet** via `react-leaflet` to display the current location, forcing a re-render on every location change.
-- **Forecast Chart**: Visualizes the 7-day temperature trend using **react-chartjs-2**.
-- **Modern UI**: Smooth layout transitions powered by **framer-motion**.
+- Live current conditions, UV, humidity, apparent temperature, wind, hourly forecast, and seven-day forecast from Open-Meteo.
+- Worldwide city and suburb search using Open-Meteo Geocoding.
+- Automatic browser location with locality resolution through BigDataCloud reverse geocoding.
+- Location-aware date, live clock, greeting, and timezone display.
+- Outdoor activity scores, comfort signals, and localized weather context calculated from live forecast data.
+- Responsive product navigation and saved locations.
 
-## Tech Stack
-
-- **Framework**: React  
-- **Styling**: Tailwind CSS  
-- **Charting**: Chart.js via `react-chartjs-2`  
-- **Mapping**: Leaflet via `react-leaflet`  
-- **Animation**: Framer Motion  
-
-## Installation and Setup
-
-1. **Clone the repository**:
+## Development
 
 ```bash
-git clone [your-repo-url]
-cd weather-dashboard-mock
+npm install
+npm start
+```
+
+Create a production build with `npm run build`.
+
+Weather and geocoding requests use public APIs and require an internet connection. Browser geolocation requires permission and a secure context (localhost is supported).
